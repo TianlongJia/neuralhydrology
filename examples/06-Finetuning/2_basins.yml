@@ -1,29 +1,29 @@
 # --- Experiment configurations --------------------------------------------------------------------
 
 # experiment name, used as folder name
-experiment_name: cudalstm_531_basins
+experiment_name: cudalstm_2_basins
 
 # place to store run directory (if empty runs are stored in $cwd$/runs/)
-run_dir:
+run_dir: ../../results
 
 # files to specify training, validation and test basins (relative to code root or absolute path)
-train_basin_file: 531_basin_list.txt
-validation_basin_file: 531_basin_list.txt
-test_basin_file: 531_basin_list.txt
+train_basin_file: 2_basin_list.txt
+validation_basin_file: 2_basin_list.txt
+test_basin_file: 2_basin_list.txt
 
 # training, validation and test time periods (format = 'dd/mm/yyyy')
-train_start_date: '01/10/1999'
-train_end_date: '30/09/2008'
-validation_start_date: '01/10/1980'
-validation_end_date: '30/09/1989'
-test_start_date: '01/10/1989'
-test_end_date: '30/09/1999'
+train_start_date: '01/10/2008'
+train_end_date: '30/12/2008'
+validation_start_date: '01/10/2007'
+validation_end_date: '30/12/2007'
+test_start_date: '01/10/2006'
+test_end_date: '30/12/2006'
 
 # fixed seed, leave empty to use a random seed
 seed: 123
 
 # which GPU (id) to use [in format of cuda:0, cuda:1 etc, or cpu, mps or None]
-device: cuda:0
+device: cpu # cuda:0
 
 # --- Validation configuration ---------------------------------------------------------------------
 
@@ -73,7 +73,7 @@ learning_rate:
     1: 5e-4
 
 # Mini-batch size
-batch_size: 256
+batch_size: 64 #256
 
 # Number of training epochs
 epochs: 3
@@ -107,7 +107,7 @@ save_validation_results: True
 dataset: camels_us
 
 # Path to CAMELS data set
-data_dir: ../../data/CAMELS_US
+data_dir: D:\Research\Projects\Hy2DL\data\CAMELS_US
 
 # Forcing product [daymet, maurer, maurer_extended, nldas, nldas_extended]
 # can be either a list of forcings or a single forcing product
